@@ -1,23 +1,22 @@
-C Projects
+Rock Paper Scissors 🎮
 
-This repository contains my C programming project and my progress as I learn and practice the C programming language.
+A simple Rock Paper Scissors game for two players, made using C.
 
-📂 Project
-1. C Project
+🎯 How to Play
+Enter the names of both players.
+Each player chooses R, P, or S.
+The program checks the choices and shows the winner 🏆
+Lowercase letters are also accepted.
 
-A small project developed using the C programming language to practice programming concepts and problem-solving.
+▶️ How to Run
+gcc rock_paper_scissors.c -o game
+./game
 
-🛠️ Technologies Used
-C
-GCC Compiler
-🎯 Purpose
-
-The purpose of this repository is to practice C programming and improve my understanding of programming fundamentals through hands-on projects.
-
-More projects will be added as I continue learning.
-
-👤 Author
-
-Fahima
-
-GitHub: https://github.com/fahimakaz2-afk
+💻 Concepts Used
+Variables
+Arrays
+if-else
+User input
+Character handling
+Basic C programming
+::
